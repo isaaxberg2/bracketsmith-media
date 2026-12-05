@@ -13,7 +13,11 @@ Read this at the start of every weekly social run. It is the single source of tr
 - Products (all $7.99 digital downloads):
   - Football Squares Pool Manager (Google Sheets + Excel): https://www.etsy.com/listing/4631676113
   - Fantasy Football Season Awards Kit (fillable PDF): https://www.etsy.com/listing/4631669618 (also on Gumroad)
-- Planned: NFL playoff pool (Dec 22), finance/budget templates (before Dec 26 for the January rush), March Madness bracket pool (Feb 1), weddings (~March). Add new products here as they launch.
+- Built, waiting to be listed: Bowl Pick'em Pool 2026-27 (Google Sheets/Excel, $7.99, after Selection Day); New Year's Eve Party Games 2027 printable PDF ($5.99) in 3 color themes = 3 listings (Midnight Gold, Black and Gold, Pink Champagne).
+- Strategy (Dec 5, 2026): Bracketsmith is a BROAD template and printables shop, not just sports. Isaac asked to expand much broader and build volume. Same product in several color themes = separate listings. Target ~35-40 listings by end of January, 100+ by summer.
+- Lanes: (1) money spreadsheets (budgets, debt payoff, savings), (2) planners and trackers (habit, goals, meal, fitness), (3) party game printables (holidays, baby/bridal shower, bachelorette, birthdays), (4) wedding planning, (5) small business tools, (6) sports pools and fantasy (seasonal), (7) students/teachers.
+- Launch order: Budget bundle (by Dec 15) -> Habit tracker + goal planner (Dec 18) -> NFL Playoff Pool (Dec 22) -> meal planner, fitness tracker, savings challenges, Valentine's/Galentine's games, Big Game party bundle, wedding planner, baby shower games, small business tracker (January) -> March Madness, bridal shower, bachelorette, St. Patrick's games (February).
+- Shop sections: Football Pools, Fantasy Football, Party Games, Budgets & Money, Planners & Trackers (add more as lanes launch). Add a Pinterest board for each lane when its first product lists.
 - On Etsy listings say "Big Game", not "Super Bowl" (trademark). Hashtags and Pinterest keywords may use "Super Bowl" as a search term.
 
 ## PostZen (connector: PostZen)
@@ -38,7 +42,7 @@ Read this at the start of every weekly social run. It is the single source of tr
 - Pinterest: keyword-rich title (under 100 chars), 2-3 sentence keyword description, `link` = the Etsy listing URL, alt text, the right board. Best times: evenings ET (8-9:30 PM) and weekends.
 - Instagram: hook in the first line, short benefit list, "Link in bio", max 5 hashtags. Best times: 11 AM-1 PM ET.
 - Vary hooks and angles each week (pain point, how it works, party tip, deadline countdown, social proof once reviews exist).
-- Seasonal priority: Dec = fantasy playoffs/awards + squares early; Jan-early Feb = squares (Big Game is the peak) + budget templates; Feb-Mar = March Madness.
+- Rotate posts across ALL lanes, not just sports. Seasonal priority: Dec = fantasy playoffs/awards + squares early; Jan-early Feb = squares (Big Game is the peak) + budget templates; Feb-Mar = March Madness.
 
 ## Weekly flow
 1. Check usage and what's already scheduled (`listPosts`).
@@ -50,3 +54,4 @@ Read this at the start of every weekly social run. It is the single source of tr
 ## Log
 - 2026-12-05: Isaac chose to stay on the PostZen free plan for now (Option A). Facebook = Instagram's automatic share to the Bracketsmith Facebook Page (being tested; not verified for API-scheduled posts). TikTok waits until a paid upgrade (unlimited posts, $3 per extra account), suggested by early January before the Big Game rush; that decision is Isaac's.
 - 2026-12-05: Created both Pinterest boards. Scheduled IG post 01 (Sat 11:30 AM) and pin 01 (Sat 8:30 PM). 2 of 20 December posts used.
+- 2026-12-05: Isaac set up his Instagram profile. Strategy changed to a broad multi-niche catalog (see Shop). Built the NYE Party Games bundle (3 themes).
