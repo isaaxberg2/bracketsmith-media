@@ -13,7 +13,12 @@ Read this at the start of every weekly social run. It is the single source of tr
 - Products (all $7.99 digital downloads):
   - Football Squares Pool Manager (Google Sheets + Excel): https://www.etsy.com/listing/4631676113
   - Fantasy Football Season Awards Kit (fillable PDF): https://www.etsy.com/listing/4631669618 (also on Gumroad)
-- Built, waiting to be listed: Bowl Pick'em Pool 2026-27 (Google Sheets/Excel, $7.99, after Selection Day); New Year's Eve Party Games 2027 printable PDF ($5.99) in 3 color themes = 3 listings (Midnight Gold, Black and Gold, Pink Champagne).
+  - New Year's Eve Party Games 2027, printable PDF, $5.99 (Party Games section, live Dec 5):
+    - Midnight Gold (navy and gold): https://www.etsy.com/listing/4633155941
+    - Black and Gold: https://www.etsy.com/listing/4633162328
+    - Pink Champagne (pink and gold): https://www.etsy.com/listing/4633162768
+    - Images for posts: run the PDFs' pages through a mockup script; party pins go on the NYE board. **Top posting priority until Dec 30.**
+- Built, waiting to be listed: Bowl Pick'em Pool 2026-27 (Google Sheets/Excel, $7.99, after Selection Day).
 - Strategy (Dec 5, 2026): Bracketsmith is a BROAD template and printables shop, not just sports. Isaac asked to expand much broader and build volume. Same product in several color themes = separate listings. Target ~35-40 listings by end of January, 100+ by summer.
 - Lanes: (1) money spreadsheets (budgets, debt payoff, savings), (2) planners and trackers (habit, goals, meal, fitness), (3) party game printables (holidays, baby/bridal shower, bachelorette, birthdays), (4) wedding planning, (5) small business tools, (6) sports pools and fantasy (seasonal), (7) students/teachers.
 - Launch order: Budget bundle (by Dec 15) -> Habit tracker + goal planner (Dec 18) -> NFL Playoff Pool (Dec 22) -> meal planner, fitness tracker, savings challenges, Valentine's/Galentine's games, Big Game party bundle, wedding planner, baby shower games, small business tracker (January) -> March Madness, bridal shower, bachelorette, St. Patrick's games (February).
@@ -27,6 +32,7 @@ Read this at the start of every weekly social run. It is the single source of tr
 - Pinterest boards:
   - Super Bowl Squares & Football Party Ideas: `227854131086813303`
   - Fantasy Football League Ideas & Awards: `227854131086813304`
+  - New Years Eve Party Games & Ideas: `227854131086818371`
 - **Free plan: 20 published posts per calendar month** (drafts don't count). Call `getUsage` before every batch and never schedule past the limit.
 - Default weekly batch on the free plan: **2 Pinterest pins + 2 Instagram posts**. If the plan is upgraded (unlimited), move to 1 pin per day + 3-4 Instagram posts.
 
@@ -55,3 +61,4 @@ Read this at the start of every weekly social run. It is the single source of tr
 - 2026-12-05: Isaac chose to stay on the PostZen free plan for now (Option A). Facebook = Instagram's automatic share to the Bracketsmith Facebook Page (being tested; not verified for API-scheduled posts). TikTok waits until a paid upgrade (unlimited posts, $3 per extra account), suggested by early January before the Big Game rush; that decision is Isaac's.
 - 2026-12-05: Created both Pinterest boards. Scheduled IG post 01 (Sat 11:30 AM) and pin 01 (Sat 8:30 PM). 2 of 20 December posts used.
 - 2026-12-05: Isaac set up his Instagram profile. Strategy changed to a broad multi-niche catalog (see Shop). Built the NYE Party Games bundle (3 themes).
+- 2026-12-05: 3 NYE listings published. Created the NYE Pinterest board.
