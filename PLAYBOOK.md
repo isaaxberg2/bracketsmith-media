@@ -48,4 +48,5 @@ Read this at the start of every weekly social run. It is the single source of tr
 5. Log the week below.
 
 ## Log
+- 2026-12-05: Isaac chose to stay on the PostZen free plan for now (Option A). Facebook = Instagram's automatic share to the Bracketsmith Facebook Page (being tested; not verified for API-scheduled posts). TikTok waits until a paid upgrade (unlimited posts, $3 per extra account), suggested by early January before the Big Game rush; that decision is Isaac's.
 - 2026-12-05: Created both Pinterest boards. Scheduled IG post 01 (Sat 11:30 AM) and pin 01 (Sat 8:30 PM). 2 of 20 December posts used.
