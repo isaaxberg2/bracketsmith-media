@@ -18,7 +18,7 @@ Read this at the start of every weekly social run. It is the single source of tr
     - Black and Gold: https://www.etsy.com/listing/4633162328
     - Pink Champagne (pink and gold): https://www.etsy.com/listing/4633162768
     - Images for posts: run the PDFs' pages through a mockup script; party pins go on the NYE board. **Top posting priority until Dec 30.**
-- Built, waiting to be listed: Bowl Pick'em Pool 2026-27 (Google Sheets/Excel, $7.99, after Selection Day).
+- Built, waiting to be listed: Bowl Pick'em Pool 2026-27 (Google Sheets/Excel, $7.99) with Selection Day matchups, sent to Isaac Dec 6. First bowl game Sat Dec 12; post it hard Dec 7-12 once its listing link is added here.
 - Strategy (Dec 5, 2026): Bracketsmith is a BROAD template and printables shop, not just sports. Isaac asked to expand much broader and build volume. Same product in several color themes = separate listings. Target ~35-40 listings by end of January, 100+ by summer.
 - Lanes: (1) money spreadsheets (budgets, debt payoff, savings), (2) planners and trackers (habit, goals, meal, fitness), (3) party game printables (holidays, baby/bridal shower, bachelorette, birthdays), (4) wedding planning, (5) small business tools, (6) sports pools and fantasy (seasonal), (7) students/teachers.
 - Launch order: Budget bundle (by Dec 15) -> Habit tracker + goal planner (Dec 18) -> NFL Playoff Pool (Dec 22) -> meal planner, fitness tracker, savings challenges, Valentine's/Galentine's games, Big Game party bundle, wedding planner, baby shower games, small business tracker (January) -> March Madness, bridal shower, bachelorette, St. Patrick's games (February).
@@ -63,3 +63,4 @@ Read this at the start of every weekly social run. It is the single source of tr
 - 2026-12-05: Isaac set up his Instagram profile. Strategy changed to a broad multi-niche catalog (see Shop). Built the NYE Party Games bundle (3 themes).
 - 2026-12-05: 3 NYE listings published. Created the NYE Pinterest board.
 - 2026-12-06: Week of Dec 7-13 approved and scheduled (images: `scripts/make_week_2026_12_07.py`). Tue 8:30 PM pin NYE Midnight Gold (hook: "party going to midnight"); Wed 12 PM IG NYE Black and Gold ("Beat the 11 PM lull"); Fri 12 PM IG Fantasy Awards Kit ("Crown your league champ"); Sat 8:30 PM pin NYE Pink Champagne (girls' night / bachelorette keywords). 6 of 20 December posts used once these publish; 14 left for Dec 14-31. Flagged to Isaac: NYE trivia Q5 answer key says "D) 12" but the question has only options A-C. Etsy shop page couldn't be fetched this run (permission prompt unanswered), so new listings weren't checked. Fantasy image is an illustrated certificate (no product images in the repo).
+- 2026-12-06: Bowl Pick'em finished with real matchups and sent to Isaac to list.
